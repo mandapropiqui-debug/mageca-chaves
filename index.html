@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mageca Chaves · Styling, produção de moda e conteúdo em Teresina</title>
+<meta name="description" content="Portfólio de Mageca Chaves, produtora de moda, stylist e criadora de conteúdo em Teresina (PI). Contratos anuais, campanhas, conteúdo avulso, styling, produção e apresentação de eventos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","name":"Mageca Chaves","jobTitle":"Produtora de moda, stylist e criadora de conteúdo","description":"Styling, fashion producer e lifestyle em Teresina, Piauí. Conteúdo para marcas no Instagram, produção de moda e apresentação de eventos.","address":{"@type":"PostalAddress","addressLocality":"Teresina","addressRegion":"PI","addressCountry":"BR"},"sameAs":["https://www.instagram.com/magecachaves/"],"knowsAbout":["Styling","Produção de moda","Conteúdo para Instagram","Apresentação de eventos","Lifestyle"],"telephone":"+55 86 99802-1245","subjectOf":[{"@type":"Organization","name":"Shopping Rio Poty"},{"@type":"Organization","name":"Festival GiraSol"},{"@type":"Organization","name":"Seu Roque"},{"@type":"Organization","name":"Art Farma"},{"@type":"Organization","name":"O Javali"},{"@type":"Organization","name":"BotoEsthetic Teresina"},{"@type":"Organization","name":"Drogarias Globo"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Que tipos de parceria a Mageca Chaves faz?","acceptedAnswer":{"@type":"Answer","text":"Contrato anual com entregas mensais, campanha extra com escopo próprio, conteúdo mensal com fotos para mídia offline, conteúdo avulso, styling e produção, e apresentação de eventos e palestras."}},
+{"@type":"Question","name":"Ela escolhe as marcas com quem trabalha?","acceptedAnswer":{"@type":"Answer","text":"Sim. Só fecha com marcas com afinidade real, com liberdade criativa, e conhece o produto antes de fechar."}},
+{"@type":"Question","name":"Onde a Mageca atua?","acceptedAnswer":{"@type":"Answer","text":"Em Teresina, no Piauí, com conteúdo no Instagram (feed, reels e stories) e presença em eventos."}},
+{"@type":"Question","name":"Como pedir uma proposta?","acceptedAnswer":{"@type":"Answer","text":"Pelo briefing de três passos desta página ou direto pelo WhatsApp +55 86 99802-1245."}}]}]}
+</script>
+<style>
+:root{--creme:#FEECD2;--cobre:#B6764F;--terra:#6B3A1C;--cafe:#3A190B;--bg:#FEECD2;--fg:#3A190B;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--fg);font-family:"Instrument Sans",system-ui,sans-serif;font-size:16px;line-height:1.5;overflow-x:hidden;-webkit-text-size-adjust:100%;transition:background-color .2s linear}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+#app{max-width:520px;margin:0 auto;position:relative}
+.fr{font-family:Fraunces,Georgia,serif}
+.k{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.it{font-style:italic;font-weight:900}.th{font-weight:200}
+.trk{position:relative}
+.stk{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px;transition:transform .3s var(--ease),background-position .6s}
+.btn svg{width:20px;height:20px;fill:currentColor}
+/* reduced motion */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* hidden start states only when animation is on */
+.anim .rv{opacity:0;transition:opacity .9s var(--ease),transform 1s var(--ease),filter .9s var(--ease),clip-path 1.1s var(--ease)}
+.anim .rv[data-rv=up]{transform:translateY(46px)}
+.anim .rv[data-rv=blur]{filter:blur(12px);transform:scale(1.04)}
+.anim .rv[data-rv=wipe]{clip-path:inset(0 100% 0 0)}
+.anim .rv[data-rv=zoom]{transform:scale(.86)}
+.anim .rv[data-rv=tilt]{transform:perspective(700px) rotateX(24deg) translateY(40px);transform-origin:50% 100%}
+.anim .rv[data-rv=side]{transform:translateX(-50px)}
+.anim .rv.in{opacity:1;transform:none;filter:none;clip-path:inset(0 0 0 0)}
+.sp .ch{display:inline-block;white-space:pre}
+.anim .sp .ch{opacity:0;transform:translateY(70%) rotate(5deg);filter:blur(6px);transition:opacity .8s var(--ease),transform .9s var(--ease),filter .8s var(--ease);transition-delay:calc(var(--i)*38ms)}
+.anim .sp.in .ch{opacity:1;transform:none;filter:none}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('anim');</script>
+
+<!-- ============ ABERTURA: CLAQUETE ============ -->
+<style>
+#open{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;color:var(--cafe)}
+#open .pn{position:absolute;top:0;height:100%;width:calc(100%/6 + 1px);background:var(--creme);transition:transform .9s var(--ease)}
+#open.off .pn{transform:translateY(-101%);transition-delay:calc(var(--i)*70ms)}
+#open .ct{position:relative;text-align:center;width:min(86vw,400px);transition:opacity .25s,transform .4s}
+#open.hit .ct{opacity:0;transform:scale(1.06)}
+#open.off{pointer-events:none}
+.clq{width:100%;height:auto;overflow:visible;cursor:pointer}
+.clq .bar{transform-box:view-box;transform-origin:20px 86px;animation:wig 2.4s ease-in-out infinite alternate;transform:rotate(-24deg)}
+@keyframes wig{from{transform:rotate(-25deg)}to{transform:rotate(-17deg)}}
+#open.hit .bar{animation:none;transform:rotate(0);transition:transform .14s cubic-bezier(.7,0,1,1)}
+#open h1{font-family:Fraunces,serif;font-weight:200;font-size:30px;line-height:1;margin-top:18px;letter-spacing:-.01em}
+#open h1 b{font-weight:900;font-style:italic}
+#open .tp{font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.7;margin-top:10px}
+#open .ent{margin-top:26px;border:1.5px solid var(--cafe);border-radius:999px;padding:12px 26px;font-weight:500;font-size:14px;letter-spacing:.06em;background:transparent;transition:background .3s,color .3s}
+#open .ent:active{background:var(--cafe);color:var(--creme)}
+#open .fl{position:absolute;inset:0;background:#fff7e8;opacity:0;pointer-events:none}
+#open.hit .fl{animation:fl .5s ease-out .12s}
+@keyframes fl{0%{opacity:.95}100%{opacity:0}}
+</style>
+<div id="open" role="dialog" aria-label="Abertura">
+ <div class="pn" style="left:0;--i:0"></div><div class="pn" style="left:16.66%;--i:1"></div><div class="pn" style="left:33.33%;--i:2"></div><div class="pn" style="left:50%;--i:3"></div><div class="pn" style="left:66.66%;--i:4"></div><div class="pn" style="left:83.33%;--i:5"></div>
+ <div class="ct">
+  <svg class="clq" viewBox="0 0 300 250" id="clq" aria-hidden="true">
+   <defs><clipPath id="cb"><rect x="20" y="56" width="260" height="30" rx="6"/></clipPath></defs>
+   <rect x="20" y="90" width="260" height="150" rx="10" fill="#3A190B"/>
+   <g fill="#FEECD2" font-family="Instrument Sans,sans-serif" font-size="11" letter-spacing="2">
+    <text x="36" y="118" opacity=".6">PRODUÇÃO</text><text x="36" y="140" font-family="Fraunces,serif" font-size="22" letter-spacing="0" font-style="italic">Mageca Chaves</text>
+    <text x="36" y="182" opacity=".6">CENA</text><text x="36" y="204" font-family="Fraunces,serif" font-size="22" letter-spacing="0">01</text>
+    <text x="110" y="182" opacity=".6">TOMADA</text><text x="110" y="204" font-family="Fraunces,serif" font-size="22" letter-spacing="0">01</text>
+    <text x="190" y="182" opacity=".6">LOCAL</text><text x="190" y="204" font-family="Fraunces,serif" font-size="22" letter-spacing="0">Teresina</text></g>
+   <g stroke="#B6764F" stroke-width="1.2"><line x1="20" y1="154" x2="280" y2="154"/><line x1="98" y1="160" x2="98" y2="228"/><line x1="178" y1="160" x2="178" y2="228"/></g>
+   <rect x="20" y="90" width="260" height="8" fill="#FEECD2"/><g clip-path="url(#cb)" id="stripes"></g>
+   <g class="bar"><rect x="20" y="56" width="260" height="30" rx="6" fill="#FEECD2" stroke="#3A190B" stroke-width="2"/><g id="stripes2" clip-path="url(#cb)"></g></g>
+  </svg>
+  <h1><b>Ma</b><span class="th">geca</span> Chaves</h1>
+  <div class="tp">Toque para bater a claquete</div>
+  <button class="ent" id="ent" type="button">Entrar direto</button>
+ </div>
+ <div class="fl"></div>
+</div>
+
+<div id="app">
+
+<!-- ============ CAPA + MANIFESTO (lâminas presas à rolagem) ============ -->
+<style>
+#capa{height:300vh;height:300svh}
+#capa .stk{background:var(--terra)}
+#capa .mf{position:absolute;inset:0;display:flex;align-items:center;padding:0 26px;color:var(--creme);z-index:1}
+#capa .mf p{font-family:Fraunces,serif;font-weight:300;font-size:clamp(27px,8vw,38px);line-height:1.12;letter-spacing:-.015em}
+#capa .mf .w{display:inline-block;opacity:.16;white-space:pre;transition:opacity .15s linear}
+#capa .mf .it{font-weight:800}
+#capa .sls{position:absolute;inset:0;z-index:2;perspective:1100px;overflow:hidden}
+#capa .sl{position:absolute;top:0;height:100%;width:12.5%;left:calc(var(--i)*12.5%)}
+.anim #capa .sl{transform:translateY(105%)}
+.anim #capa.go .sl{animation:slin 1.15s var(--ease) both;animation-delay:calc(var(--i)*70ms + 250ms)}
+@keyframes slin{from{transform:translateY(105%)}to{transform:none}}
+#capa .si{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden;background:var(--cafe)}
+#capa .si img{position:absolute;top:0;height:100%;width:var(--cw,390px);max-width:none;left:calc(var(--i) * var(--cw,390px) / -8);object-fit:cover;object-position:50% 12%}
+#capa .shade{position:absolute;inset:0;z-index:3;background:linear-gradient(180deg,rgba(58,25,11,.25) 0%,rgba(58,25,11,0) 30%,rgba(58,25,11,.1) 55%,rgba(58,25,11,.82) 100%);pointer-events:none}
+#capa .wm{position:absolute;left:22px;right:22px;bottom:11vh;z-index:4;color:var(--creme);pointer-events:none}
+#capa .wm h1{font-family:Fraunces,serif;font-size:clamp(96px,31vw,160px);line-height:.82;letter-spacing:-.045em;margin-left:-6px;white-space:nowrap}
+#capa .wm h1 .a{font-weight:900;font-style:italic}#capa .wm h1 .b{font-weight:200}
+#capa .wm p{font-size:15px;margin-top:16px;max-width:26ch;line-height:1.35}
+#capa .wm .k{margin-top:14px;font-size:10.5px}
+.anim #capa .wm h1 .a,.anim #capa .wm h1 .b{display:inline-block;opacity:0}
+.anim #capa.go .wm h1 .a{animation:wa 1.1s var(--ease) 1.2s both}
+.anim #capa.go .wm h1 .b{animation:wb 1.4s var(--ease) 1.5s both}
+@keyframes wa{from{opacity:0;transform:translateY(60%) rotate(-6deg);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+@keyframes wb{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+.anim #capa .wm p,.anim #capa .wm .k{opacity:0}
+.anim #capa.go .wm p{animation:fa 1s var(--ease) 2.2s both}
+.anim #capa.go .wm .k{animation:fa 1s var(--ease) 2.5s both}
+@keyframes fa{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+#capa .hint{position:absolute;right:22px;bottom:11vh;z-index:4;writing-mode:vertical-rl;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--creme);display:flex;align-items:center;gap:10px;opacity:.85}
+#capa .hint::after{content:"";width:1px;height:46px;background:var(--creme);transform-origin:top;animation:ln 2s var(--ease) infinite}
+@keyframes ln{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+</style>
+<section id="capa" class="trk"><div class="stk">
+ <div class="mf"><p id="manif"><span class="w">Só fecho com marca em que acredito. </span><span class="w it">Conheço o produto </span><span class="w">antes de gravar. Quando tenho liberdade para criar, o conteúdo fica com a minha cara. Estou na frente da câmera e também </span><span class="w it">por trás: </span><span class="w">styling, produção e a cabeça do que vai ao ar.</span></p></div>
+ <div class="sls" id="sls"></div>
+ <div class="shade"></div>
+ <div class="wm"><h1 aria-label="Mageca"><span class="a">Ma</span><span class="b">geca</span></h1><p>Na frente e por trás da câmera.</p><div class="k">Styling · Fashion Producer · Lifestyle<br>Teresina, Piauí</div></div>
+ <div class="hint">role</div>
+</div></section>
+
+<!-- ============ PASSARELA ============ -->
+<style>
+#pass{height:560vh;height:560svh;background:var(--bg);border-radius:38px 38px 0 0;margin-top:-38px;position:relative;z-index:3}
+#pass .stk{border-radius:38px 38px 0 0}
+#pass .hd{position:absolute;top:calc(env(safe-area-inset-top) + 22px);left:22px;right:22px;display:flex;justify-content:space-between;align-items:flex-end;z-index:5}
+#pass h2{font-family:Fraunces,serif;font-weight:200;font-size:44px;line-height:.9;letter-spacing:-.03em}
+#pass h2 b{font-weight:900;font-style:italic}
+#pass .cnt{font-family:Fraunces,serif;font-size:34px;font-weight:300;font-variant-numeric:tabular-nums}
+#pass .cnt small{font-size:15px;opacity:.55}
+#pass .stage{position:absolute;inset:0;perspective:900px;perspective-origin:50% 34%}
+#pass .cd{position:absolute;left:13%;width:74%;top:17svh;height:63svh;border-radius:22px;overflow:hidden;background:var(--terra);will-change:transform,opacity;transform-origin:50% 100%}
+#pass .cd img,#pass .cd video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#pass .cd .dm{position:absolute;inset:0;background:var(--cafe);opacity:0}
+#pass .cd .cp{position:absolute;left:0;right:0;bottom:0;padding:44px 16px 14px;background:linear-gradient(0deg,rgba(58,25,11,.8),rgba(58,25,11,0));color:var(--creme);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+#pass .cd .cp b{display:block;font-family:Fraunces,serif;font-size:21px;letter-spacing:0;text-transform:none;font-weight:600;line-height:1.1;margin-bottom:3px}
+#pass .ft{position:absolute;bottom:calc(env(safe-area-inset-bottom) + 3svh);left:0;right:0;text-align:center;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.65}
+</style>
+<section id="pass" class="trk"><div class="stk">
+ <div class="hd"><h2 class="sp" data-split><span class="th">Pas</span><b>sarela</b></h2><div class="cnt"><span id="pc">01</span><small> / 08</small></div></div>
+ <div class="stage" id="pstage"></div>
+ <div class="ft">role para avançar o desfile</div>
+</div></section>
+
+<!-- ============ CAPÍTULO SHOPPING RIO POTY ============ -->
+<style>
+#rio{height:820vh;height:820svh;background:var(--bg);position:relative;z-index:4}
+#rio .stk{background:var(--bg)}
+#rio .rt{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;padding:0 22px;z-index:1}
+#rio .rt .k{margin-bottom:10px}
+#rio .rt .a{font-family:Fraunces,serif;font-weight:200;font-size:13vw;line-height:.9;letter-spacing:-.03em}
+#rio .rt .b{font-family:Fraunces,serif;font-weight:900;font-style:italic;font-size:21vw;line-height:.85;letter-spacing:-.045em}
+#rio .rt .ctr{margin-top:22px;font-size:14px;max-width:28ch;opacity:.8}
+#rio .iris{position:absolute;inset:0;z-index:2;background:var(--cafe);clip-path:circle(0px at 50% 50%)}
+#rio .rl{position:absolute;inset:0;overflow:hidden}
+#rio .rl video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#rio .gr{position:absolute;inset:0;z-index:3;background:linear-gradient(0deg,rgba(58,25,11,.85) 0%,rgba(58,25,11,0) 45%);pointer-events:none;opacity:0}
+#rio .cps{position:absolute;left:22px;right:22px;bottom:calc(env(safe-area-inset-bottom) + 11svh);z-index:4;color:var(--creme);height:120px}
+#rio .cps div{position:absolute;left:0;bottom:0;opacity:0}
+#rio .cps b{display:block;font-family:Fraunces,serif;font-weight:200;font-size:58px;line-height:.9;letter-spacing:-.03em}
+#rio .cps span{font-family:Fraunces,serif;font-weight:700;font-style:italic;font-size:24px;line-height:1.1;display:block;margin-top:4px}
+#rio .cps small{display:block;font-size:12px;opacity:.8;margin-top:6px;letter-spacing:.04em}
+#rio .dts{position:absolute;right:20px;top:calc(env(safe-area-inset-top) + 24px);z-index:4;display:flex;flex-direction:column;gap:8px;opacity:0}
+#rio .dts i{width:6px;height:6px;border-radius:50%;background:var(--creme);opacity:.4;transition:all .4s var(--ease)}
+#rio .dts i.on{opacity:1;height:22px;border-radius:6px}
+</style>
+<section id="rio" class="trk"><div class="stk">
+ <div class="rt"><div class="k rv" data-rv="up">Capítulo principal · contrato anual</div>
+  <div class="a rv" data-rv="side">Shopping</div>
+  <div class="b rv" data-rv="blur">Rio P<span id="rio-o">o</span>ty</div>
+  <div class="ctr rv" data-rv="up">De 2023 a 2026, entregas mensais de conteúdo no shopping. Role: o círculo abre.</div></div>
+ <div class="iris" id="iris"></div>
+ <div class="gr" id="rgr"></div>
+ <div class="dts" id="rdts"></div>
+ <div class="cps" id="rcps"></div>
+</div></section>
+
+<!-- ============ MARCAS (cenas inclinadas empilhando) ============ -->
+<style>
+#marcas{height:600vh;height:600svh;position:relative;z-index:5;background:var(--bg)}
+#marcas .stk{background:var(--cafe);perspective:1200px}
+#marcas .sc{position:absolute;inset:0;overflow:hidden;background:var(--terra);will-change:transform;transform-origin:50% 100%;border-radius:30px 30px 0 0}
+#marcas .sc img,#marcas .sc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+#marcas .sc .gr{position:absolute;inset:0;background:linear-gradient(0deg,rgba(58,25,11,.9) 0%,rgba(58,25,11,.2) 40%,rgba(58,25,11,0) 62%)}
+#marcas .sc .dm{position:absolute;inset:0;background:var(--cafe);opacity:0;pointer-events:none}
+#marcas .sc .tx{position:absolute;left:22px;right:22px;bottom:calc(env(safe-area-inset-bottom) + 11svh);color:var(--creme)}
+#marcas .sc .tx .k{margin-bottom:8px}
+#marcas .sc .tx h3{font-family:Fraunces,serif;font-size:clamp(46px,15vw,76px);line-height:.9;letter-spacing:-.035em}
+#marcas .sc .tx h3 .a{font-weight:200}#marcas .sc .tx h3 .b{font-weight:900;font-style:italic}
+#marcas .sc .tx p{font-size:16px;margin-top:10px;opacity:.9}
+#marcas .num{position:absolute;top:calc(env(safe-area-inset-top) + 20px);right:20px;z-index:9;font-family:Fraunces,serif;color:var(--creme);font-size:20px;font-weight:300}
+.mq{overflow:hidden;background:var(--cafe);color:var(--creme);padding:22px 0;position:relative;z-index:6;white-space:nowrap}
+.mq div{display:inline-flex;gap:26px;animation:mq 30s linear infinite;padding-left:26px}
+.mq span{font-family:Fraunces,serif;font-size:30px;font-weight:300;font-style:italic;display:inline-flex;align-items:center;gap:26px}
+.mq span b{font-style:normal;font-weight:900;font-size:16px;color:var(--cobre);letter-spacing:.04em}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<section id="marcas" class="trk"><div class="stk" id="mstk"><div class="num"><span id="mn">01</span> / 05</div></div></section>
+<div class="mq" id="mq" aria-label="Marcas com quem já trabalhou"><div id="mqi"></div></div>
+
+<!-- ============ ARQUIVO ============ -->
+<style>
+#arq{position:relative;z-index:6;background:var(--bg);color:var(--fg);padding:72px 0 64px;border-radius:38px 38px 0 0;margin-top:-1px}
+#arq .hd{padding:0 22px}
+#arq h2{font-family:Fraunces,serif;font-weight:200;font-size:54px;line-height:.9;letter-spacing:-.03em}
+#arq h2 b{font-weight:900;font-style:italic}
+#arq .sub{font-size:16px;max-width:30ch;margin-top:10px;opacity:.8}
+#arq .chips{display:flex;gap:8px;overflow-x:auto;padding:22px 22px 6px;scrollbar-width:none}
+#arq .chips::-webkit-scrollbar{display:none}
+#arq .chips button{flex:none;min-height:44px;padding:9px 18px;border-radius:999px;border:1.5px solid currentColor;font-size:13px;font-weight:500;transition:background .35s var(--ease),color .35s,transform .3s var(--ease)}
+#arq .chips button.on{background:var(--cafe);color:var(--creme);border-color:var(--cafe)}
+#arq .chips button:active{transform:scale(.94)}
+#arq .wall{overflow-x:auto;padding:18px 22px 24px;perspective:900px;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
+#arq .wall::-webkit-scrollbar{display:none}
+#arq .rows{display:flex;flex-direction:column;gap:12px;width:max-content}
+#arq .row{display:flex;gap:12px}
+#arq .row:nth-child(2){margin-left:min(16vw,80px)}
+#arq .tl{flex:none;width:min(34vw,170px);aspect-ratio:9/15;border-radius:18px;overflow:hidden;position:relative;background:var(--terra);transition:width .55s var(--ease),opacity .45s,margin .55s var(--ease),transform .2s;will-change:transform}
+#arq .tl.hid{width:0;opacity:0;margin-right:-12px;pointer-events:none}
+#arq .tl img,#arq .tl video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#arq .tl i{position:absolute;left:10px;bottom:8px;font-style:normal;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--creme);background:rgba(58,25,11,.55);padding:3px 8px;border-radius:999px}
+#arq .tl .pl{position:absolute;right:10px;top:10px;width:24px;height:24px;border-radius:50%;background:rgba(254,236,210,.9)}
+#arq .tl .pl::after{content:"";position:absolute;left:9px;top:7px;border-left:8px solid var(--cafe);border-top:5px solid transparent;border-bottom:5px solid transparent}
+#arq .hnt{padding:0 22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+#lb{position:fixed;inset:0;z-index:90;background:rgba(58,25,11,.94);display:none;align-items:center;justify-content:center}
+#lb.on{display:flex}
+#lb .in{position:relative;width:min(88vw,400px);max-height:88svh;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:var(--cafe)}
+#lb .in img,#lb .in video{width:100%;height:100%;object-fit:contain}
+#lb .x{position:absolute;top:calc(env(safe-area-inset-top) + 16px);right:16px;width:44px;height:44px;border-radius:50%;background:var(--creme);color:var(--cafe);font-size:22px;line-height:1}
+</style>
+<section id="arq"><div class="hd"><div class="k rv" data-rv="up">Arquivo de trabalhos</div><h2 class="sp" data-split><span class="th">A pa</span><b>rede</b></h2><p class="sub rv" data-rv="up">Arraste de lado. A parede recua nas pontas. Toque num quadro para ver.</p></div>
+ <div class="chips rv" data-rv="up" id="chips"><button class="on" data-f="all">Tudo</button><button data-f="f">À frente</button><button data-f="b">Por trás</button><button data-f="rio">Shopping Rio Poty</button><button data-f="ev">Eventos</button><button data-f="lk">Looks</button></div>
+ <div class="wall" id="wall"><div class="rows" id="rows"><div class="row"></div><div class="row"></div></div></div>
+ <div class="hnt">← arraste →</div>
+</section>
+<div id="lb"><div class="in" id="lbi"></div><button class="x" id="lbx" aria-label="Fechar">×</button></div>
+
+<!-- ============ BASTIDOR (arara) ============ -->
+<style>
+#bast{position:relative;z-index:6;background:var(--terra);color:var(--creme);padding:80px 0 60px;border-radius:38px 38px 0 0;overflow:hidden}
+#bast .hd{padding:0 22px}
+#bast h2{font-family:Fraunces,serif;font-weight:200;font-size:54px;line-height:.9;letter-spacing:-.03em}
+#bast h2 b{font-weight:900;font-style:italic}
+#bast .sub{font-size:16px;max-width:30ch;margin-top:10px;opacity:.85}
+#bast .rack{position:relative;height:540px;margin-top:20px;touch-action:pan-y;perspective:1000px}
+#bast .rack::before{content:"";position:absolute;left:-10%;right:-10%;top:26px;height:2px;background:var(--cobre);border-radius:2px}
+#bast .cb{position:absolute;left:50%;top:26px;width:60%;max-width:290px;height:420px;margin-left:calc(-1 * min(30%,145px));transform-origin:50% -26px;transition:transform .8s var(--ease)}
+#bast .cb .hk{position:absolute;left:50%;top:-30px;width:30px;height:30px;margin-left:-15px;border:2px solid var(--cobre);border-bottom-color:transparent;border-radius:50%}
+#bast .cb .in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s var(--ease)}
+#bast .cb.flip .in{transform:rotateY(180deg)}
+#bast .fc,#bast .bk{position:absolute;inset:0;border-radius:20px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+#bast .fc img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+#bast .fc i{position:absolute;left:12px;bottom:12px;font-style:normal;font-family:Fraunces,serif;font-weight:700;font-size:22px;color:var(--creme)}
+#bast .fc::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(0deg,rgba(58,25,11,.8),rgba(58,25,11,0))}
+#bast .fc i{z-index:2}
+#bast .bk{transform:rotateY(180deg);background:var(--creme);color:var(--cafe);padding:26px 22px;display:flex;flex-direction:column;justify-content:center}
+#bast .bk b{font-family:Fraunces,serif;font-size:34px;font-weight:200;line-height:1;letter-spacing:-.02em}
+#bast .bk b em{font-weight:900}
+#bast .bk p{font-size:16px;margin-top:14px;line-height:1.4}
+#bast .ctl{display:flex;justify-content:center;gap:10px;margin-top:6px}
+#bast .ctl button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--creme);font-size:20px;transition:transform .3s var(--ease),background .3s}
+#bast .ctl button:active{transform:scale(.9);background:var(--creme);color:var(--cafe)}
+</style>
+<section id="bast"><div class="hd"><div class="k rv" data-rv="up">Por trás da câmera</div><h2 class="sp" data-split><span class="th">A</span> <b>arara</b></h2><p class="sub rv" data-rv="up">Puxe um cabide. Toque no cartão para virar.</p></div>
+ <div class="rack" id="rack"></div><div class="ctl"><button id="bprev" aria-label="Anterior">←</button><button id="bnext" aria-label="Próximo">→</button></div>
+</section>
+
+<!-- ============ PALCO (apresentadora) ============ -->
+<style>
+#palco{position:relative;z-index:6;background:var(--cafe);color:var(--creme);padding:80px 0 56px;border-radius:38px 38px 0 0}
+#palco .hd{padding:0 22px}
+#palco h2{font-family:Fraunces,serif;font-weight:200;font-size:54px;line-height:.9;letter-spacing:-.03em}
+#palco h2 b{font-weight:900;font-style:italic}
+#palco .sub{font-size:16px;max-width:32ch;margin-top:10px;opacity:.85}
+#palco .vf{position:relative;margin-top:26px}
+#palco .rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 17vw;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#palco .rail::-webkit-scrollbar{display:none}
+#palco .pv{flex:0 0 66vw;max-width:340px;aspect-ratio:9/16;scroll-snap-align:center;border-radius:16px;overflow:hidden;position:relative;background:var(--terra);transition:filter .2s;min-width:0}
+#palco .pv video{width:100%;height:100%;object-fit:cover}
+#palco .pv .lb{position:absolute;left:12px;right:12px;bottom:12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:rgba(58,25,11,.55);padding:6px 10px;border-radius:999px;width:fit-content}
+#palco .vfo{position:absolute;inset:0;pointer-events:none;display:flex;align-items:center;justify-content:center}
+#palco .vfo div{position:relative;width:min(66vw,340px);aspect-ratio:9/16;margin:0 auto}
+#palco .vfo div::before,#palco .vfo div::after,#palco .vfo i::before,#palco .vfo i::after{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--creme)}
+#palco .vfo div::before{left:-8px;top:-8px;border-right:0;border-bottom:0}
+#palco .vfo div::after{right:-8px;top:-8px;border-left:0;border-bottom:0}
+#palco .vfo i::before{left:-8px;bottom:-8px;border-right:0;border-top:0}
+#palco .vfo i::after{right:-8px;bottom:-8px;border-left:0;border-top:0}
+#palco .vfo i{position:absolute;inset:0}
+#palco .rec{position:absolute;left:14px;top:14px;font-size:11px;letter-spacing:.14em;display:flex;align-items:center;gap:7px;color:var(--creme)}
+#palco .rec::before{content:"";width:9px;height:9px;border-radius:50%;background:#e4572e;animation:bl 1.1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+#palco .tc{position:absolute;right:14px;top:14px;font-size:11px;letter-spacing:.1em;font-variant-numeric:tabular-nums}
+</style>
+<section id="palco"><div class="hd"><div class="k rv" data-rv="up">Apresentadora</div><h2 class="sp" data-split><span class="th">No</span> <b>palco</b></h2><p class="sub rv" data-rv="up">Festivais, eventos e conversas. Deslize: quem está no foco fica nítido.</p></div>
+ <div class="vf"><div class="rail" id="rail"></div><div class="vfo"><div><span class="rec">REC</span><span class="tc" id="tc">00:00:00</span><i></i></div></div></div>
+</section>
+
+<!-- ============ COMO TRABALHAR COMIGO ============ -->
+<style>
+#fmt{position:relative;z-index:6;background:var(--cobre);color:var(--cafe);padding:80px 0 60px;border-radius:38px 38px 0 0}
+#fmt .hd{padding:0 22px}
+#fmt h2{font-family:Fraunces,serif;font-weight:200;font-size:46px;line-height:.92;letter-spacing:-.03em}
+#fmt h2 b{font-weight:900;font-style:italic}
+#fmt .crit{padding:0 22px;margin-top:18px;display:grid;gap:6px;font-size:16px}
+#fmt .crit div{border-top:1px solid rgba(58,25,11,.45);padding-top:6px;display:flex;gap:10px;align-items:baseline}
+#fmt .crit b{font-family:Fraunces,serif;font-style:italic;font-weight:800;font-size:18px}
+#fmt .fan{display:flex;gap:14px;overflow-x:auto;padding:34px 22px 28px;perspective:900px;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#fmt .fan::-webkit-scrollbar{display:none}
+#fmt .fc{flex:0 0 min(64vw,270px);height:340px;border-radius:22px;background:var(--creme);padding:22px 20px;display:flex;flex-direction:column;justify-content:space-between;scroll-snap-align:center;transition:transform .15s linear;will-change:transform}
+#fmt .fc .n{font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:44px;color:var(--cobre);line-height:1}
+#fmt .fc h3{font-family:Fraunces,serif;font-size:29px;line-height:1;letter-spacing:-.02em;font-weight:800}
+#fmt .fc h3 span{font-weight:200}
+#fmt .fc p{font-size:16px;line-height:1.35;margin-top:10px}
+#fmt .hnt{padding:0 22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+</style>
+<section id="fmt"><div class="hd"><div class="k rv" data-rv="up">Como trabalhar comigo</div><h2 class="sp" data-split><span class="th">Seis</span> <b>formas</b><br><span class="th">de fazer</span> <b>juntas</b></h2></div>
+ <div class="crit rv" data-rv="up"><div><b>Afinidade.</b> Só marcas com afinidade real</div><div><b>Liberdade.</b> Liberdade para criar</div><div><b>Produto.</b> Conheço o produto antes de fechar</div></div>
+ <div class="fan" id="fan"></div><div class="hnt">← deslize →</div>
+</section>
+
+<!-- ============ BRIEFING + FAQ + CONTATO ============ -->
+<style>
+#brief{position:relative;z-index:7;background:var(--cafe);color:var(--creme);padding:84px 22px 40px;border-radius:38px 38px 0 0}
+#brief .k{color:var(--cobre);opacity:1}
+#brief h2{font-family:Fraunces,serif;font-weight:200;font-size:clamp(50px,15vw,74px);line-height:.88;letter-spacing:-.035em;margin:10px 0 24px}
+#brief h2 b{font-weight:900;font-style:italic}
+.paper{background:var(--creme);color:var(--cafe);border-radius:26px;padding:24px 20px 22px;min-height:370px;position:relative;overflow:hidden}
+.paper .stp{display:none}.paper .stp.on{display:block;animation:stin .6s var(--ease) both}
+@keyframes stin{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
+.paper .sn{display:flex;gap:6px;margin-bottom:20px}
+.paper .sn i{height:4px;flex:1;border-radius:4px;background:rgba(58,25,11,.18);overflow:hidden;position:relative}
+.paper .sn i::after{content:"";position:absolute;inset:0;background:var(--terra);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
+.paper .sn i.on::after{transform:scaleX(1)}
+.paper .q{font-family:Fraunces,serif;font-size:32px;line-height:1;font-weight:300;letter-spacing:-.02em;margin-bottom:16px}
+.paper .q b{font-weight:800;font-style:italic}
+.paper label{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:14px;color:var(--terra)}
+.paper input[type=text]{width:100%;border:0;border-bottom:2px solid var(--cafe);background:transparent;font:500 20px Fraunces,serif;color:var(--cafe);padding:8px 0;border-radius:0;outline:0}
+.paper input[type=text]:focus{border-bottom-color:var(--cobre)}
+.paper input.bad{animation:sh .4s}
+@keyframes sh{20%{transform:translateX(-8px)}60%{transform:translateX(8px)}}
+.paper .ln{display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid rgba(58,25,11,.2);font-size:16px;cursor:pointer;user-select:none}
+.paper .ln .ck{flex:none;width:26px;height:26px;border:2px solid var(--cafe);border-radius:50%;position:relative;transition:background .3s}
+.paper .ln .ck::after{content:"";position:absolute;left:7px;top:2px;width:7px;height:13px;border:solid var(--creme);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(0);transition:transform .35s var(--ease)}
+.paper .ln.on .ck{background:var(--terra)}
+.paper .ln.on .ck::after{transform:rotate(45deg) scale(1)}
+.paper .nx{margin-top:20px;width:100%;justify-content:center;background:linear-gradient(100deg,var(--cafe),var(--terra),var(--cafe));background-size:200% 100%;color:var(--creme)}
+.paper .nx:active{transform:scale(.97);background-position:100% 0}
+.paper .bk{margin-top:10px;width:100%;text-align:center;font-size:13px;opacity:.7;padding:8px}
+.tkt{background:var(--cobre);color:var(--cafe);border-radius:20px;padding:22px 20px 24px;position:relative;font-family:"Instrument Sans",monospace;animation:stin .8s var(--ease) both}
+.tkt::before,.tkt::after{content:"";position:absolute;top:96px;width:22px;height:22px;border-radius:50%;background:var(--cafe)}
+.tkt::before{left:-11px}.tkt::after{right:-11px}
+.tkt .th2{font-family:Fraunces,serif;font-size:30px;font-weight:300;letter-spacing:-.02em;line-height:1}
+.tkt .th2 b{font-weight:900;font-style:italic}
+.tkt .tm{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;margin:6px 0 30px;opacity:.75}
+.tkt .dash{border-top:2px dashed rgba(58,25,11,.55);margin:6px -20px 16px}
+.tkt dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:15px}
+.tkt dt{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;padding-top:3px}
+.tkt dd{font-weight:600}
+.tkt .wa{margin-top:20px;width:100%;justify-content:center;background:var(--cafe);color:var(--creme)}
+.tkt .ed{display:block;text-align:center;margin-top:12px;font-size:13px;text-decoration:underline;opacity:.8;width:100%}
+.faq{margin-top:48px;display:grid;gap:10px}
+.faq h3{font-family:Fraunces,serif;font-weight:200;font-size:34px;letter-spacing:-.02em;margin-bottom:6px}
+.faq h3 b{font-weight:900;font-style:italic}
+.fq{border-radius:20px;background:rgba(254,236,210,.1);overflow:hidden}
+.fq button{width:100%;text-align:left;padding:16px 18px;display:flex;justify-content:space-between;gap:14px;align-items:center;font-weight:500;font-size:16px;line-height:1.25}
+.fq button::after{content:"+";font-family:Fraunces,serif;font-size:28px;font-weight:300;transition:transform .5s var(--ease);color:var(--cobre)}
+.fq.on button::after{transform:rotate(135deg)}
+.fq .an{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease)}
+.fq.on .an{grid-template-rows:1fr}
+.fq .an div{overflow:hidden}
+.fq .an p{padding:0 18px 18px;font-size:16px;opacity:.9}
+.cts{margin-top:44px;display:grid;gap:12px}
+.cts .btn{justify-content:center;font-size:16px;padding:17px 22px}
+.cts .w{background:linear-gradient(100deg,#B6764F,#D49A72,#B6764F);background-size:200% 100%;color:var(--cafe);animation:gs 4s linear infinite}
+@keyframes gs{to{background-position:200% 0}}
+.cts .i{border:1.5px solid var(--creme)}
+.sig{margin-top:56px;text-align:center}
+.sig svg{width:100%;max-width:340px;height:auto;overflow:visible}
+.sig .uln{stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 1.8s var(--ease) .5s}
+.sig.in .uln{stroke-dashoffset:0}
+.sig .nm{clip-path:inset(0 100% 0 0);transition:clip-path 1.6s var(--ease)}
+.sig.in .nm{clip-path:inset(0 0 0 0)}
+html:not(.anim) .sig .uln{stroke-dashoffset:0}html:not(.anim) .sig .nm{clip-path:none}
+.sig small{display:block;margin-top:6px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.65}
+</style>
+<section id="brief"><div class="k rv" data-rv="up">Briefing em três passos</div>
+ <h2 class="sp" data-split><span class="th">Vamos trabalhar</span> <b>juntas?</b></h2>
+ <div class="paper rv" data-rv="tilt" id="paper">
+  <div class="sn"><i class="on"></i><i></i><i></i></div>
+  <div class="stp on" data-s="0"><div class="q">Quem é a <b>marca</b>?</div>
+   <label for="f-marca">Nome da marca</label><input type="text" id="f-marca" autocomplete="off" placeholder="Ex.: Sua Marca">
+   <label for="f-seg">Segmento</label><input type="text" id="f-seg" list="segs" autocomplete="off" placeholder="Ex.: moda, saúde, gastronomia">
+   <datalist id="segs"><option>Moda</option><option>Beleza e estética</option><option>Saúde e bem-estar</option><option>Gastronomia</option><option>Shopping e varejo</option><option>Eventos</option><option>Fitness</option><option>Turismo</option></datalist>
+   <button type="button" class="btn nx" data-go="1">Continuar</button></div>
+  <div class="stp" data-s="1"><div class="q">O que a marca <b>precisa</b>?</div>
+   <div id="needs"></div>
+   <button type="button" class="btn nx" data-go="2">Continuar</button><button type="button" class="bk" data-go="0">Voltar</button></div>
+  <div class="stp" data-s="2"><div class="q"><b>Quando</b> começa?</div>
+   <label for="f-qd">Mês, data ou prazo</label><input type="text" id="f-qd" autocomplete="off" placeholder="Ex.: janeiro, ou 20/01">
+   <button type="button" class="btn nx" data-go="3">Montar minha ordem do dia</button><button type="button" class="bk" data-go="1">Voltar</button></div>
+ </div>
+ <div class="tkt" id="tkt" hidden>
+  <div class="th2">Ordem do <b>dia</b></div><div class="tm">Mageca Chaves · Teresina</div><div class="dash"></div>
+  <dl id="tdl"></dl>
+  <a class="btn wa" id="twa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Enviar no WhatsApp</a>
+  <button type="button" class="ed" id="ted">Editar</button>
+ </div>
+
+ <div class="faq"><h3 class="sp" data-split><span class="th">Dúvidas</span> <b>comuns</b></h3>
+  <div class="fq rv" data-rv="up"><button type="button">Que tipos de parceria a Mageca faz?</button><div class="an"><div><p>Contrato anual com entregas mensais, campanha extra com escopo próprio, conteúdo mensal com fotos para mídia offline, conteúdo avulso, styling e produção, e apresentação de eventos e palestras.</p></div></div></div>
+  <div class="fq rv" data-rv="up"><button type="button">Ela escolhe as marcas com quem trabalha?</button><div class="an"><div><p>Sim. Só fecha com marcas em que há afinidade real, com liberdade criativa, e conhece o produto antes de fechar.</p></div></div></div>
+  <div class="fq rv" data-rv="up"><button type="button">Onde a Mageca atua?</button><div class="an"><div><p>Em Teresina, no Piauí, com conteúdo no Instagram (feed, reels e stories) e presença em eventos.</p></div></div></div>
+  <div class="fq rv" data-rv="up"><button type="button">Quais marcas já trabalharam com ela?</button><div class="an"><div><p>Entre elas, Shopping Rio Poty (contrato anual desde 2023), Festival GiraSol, Seu Roque, Art Farma, O Javali, BotoEsthetic Teresina e Drogarias Globo.</p></div></div></div>
+  <div class="fq rv" data-rv="up"><button type="button">Como pedir uma proposta?</button><div class="an"><div><p>Preencha o briefing de três passos aqui em cima ou chame direto no WhatsApp. A proposta é montada para cada marca.</p></div></div></div>
+ </div>
+
+ <div class="cts">
+  <a class="btn w rv" data-rv="zoom" target="_blank" rel="noopener" href="https://wa.me/5586998021245?text=Ol%C3%A1%2C%20Mageca!%0AVim%20pelo%20seu%20portf%C3%B3lio%20e%20quero%20receber%20uma%20proposta."><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Chamar no WhatsApp</a>
+  <a class="btn i rv" data-rv="zoom" target="_blank" rel="noopener" href="https://www.instagram.com/magecachaves/"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.500A4.500 4.500 0 1 1 7.500 12 4.500 4.500 0 0 1 12 7.500Zm0 2A2.500 2.500 0 1 0 14.500 12 2.500 2.500 0 0 0 12 9.500ZM17.300 6a1.200 1.200 0 1 1-1.200 1.200A1.200 1.200 0 0 1 17.300 6Z"/></svg>@magecachaves</a>
+ </div>
+ <div class="sig rv" data-rv="up" id="sig"><svg viewBox="0 0 320 130" role="img" aria-label="Assinatura Mageca"><text class="nm" x="160" y="84" text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-weight="300" font-size="82" fill="#FEECD2">Mageca</text><path class="uln" d="M34 104 C110 120 200 92 288 106" fill="none" stroke="#B6764F" stroke-width="3" stroke-linecap="round"/></svg><small>Teresina · Piauí</small></div>
+</section>
+
+</div><!-- /app -->
+
+<!-- ============ FIXOS: índice lateral + Proposta ============ -->
+<style>
+#idx{position:fixed;top:22vh;bottom:22vh;right:max(8px,calc(50% - 252px));width:20px;z-index:60;opacity:0;pointer-events:none;transition:opacity .6s}
+#idx.on{opacity:1;pointer-events:auto}
+#idx::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:1.5px;background:currentColor;opacity:.3;border-radius:2px}
+#idx a{position:absolute;left:5px;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:.35;transform:scale(.55);transition:all .4s var(--ease)}
+#idx a.on{opacity:1;transform:scale(1)}
+#idx .sun{position:absolute;left:3px;width:14px;height:14px;border-radius:50%;background:var(--cobre);top:0;margin-top:-7px;opacity:.95}
+#idx{color:var(--cream,#FEECD2);mix-blend-mode:difference}
+#prop{position:fixed;right:max(14px,calc(50% - 246px));bottom:calc(env(safe-area-inset-bottom) + 16px);z-index:70;display:flex;align-items:center;gap:8px;height:44px;padding:0 16px 0 8px;border-radius:999px;background:var(--cobre);color:var(--cafe);font-size:13px;font-weight:600;letter-spacing:.04em;transform:translateY(90px);opacity:0;transition:transform .7s var(--ease),opacity .5s,background .4s;text-decoration:none}
+#prop.on{transform:none;opacity:1}
+#prop svg{width:30px;height:30px}
+#prop:active{transform:scale(.94)}
+</style>
+<nav id="idx" aria-label="Índice"><span class="sun" id="sun"></span></nav>
+<a id="prop" href="#brief" aria-label="Pedir proposta"><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="15" fill="#3A190B"/><text x="9.600" y="20.500" text-anchor="middle" font-family="Fraunces,serif" font-weight="200" font-size="15" fill="#FEECD2">M</text><text x="20.200" y="20.500" text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-weight="900" font-size="15" fill="#B6764F">C</text></svg>Proposta</a>
+
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const root=document.documentElement,ANIM=root.classList.contains('anim');
+const H=()=>innerHeight;
+
+/* ---------- dados de mídia ---------- */
+const M='m/';
+const P=n=>M+'p'+n+'.jpg',V=n=>M+'v'+n+'.mp4',VP=n=>M+'v'+n+'.jpg';
+const vid=(n,cls)=>{const v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.setAttribute('muted','');v.preload='none';v.poster=VP(n);v.dataset.src=V(n);v.dataset.n=n;if(cls)v.className=cls;return v};
+const act=(v,on)=>{if(!v)return;if(on){if(!v.getAttribute('src')){v.src=v.dataset.src}const p=v.play();if(p&&p.catch)p.catch(()=>{})}else{if(!v.paused)v.pause()}};
+
+/* ---------- claquete: listras ---------- */
+(()=>{const ns='http://www.w3.org/2000/svg';['stripes','stripes2'].forEach(id=>{const g=$('#'+id);if(id==='stripes')return;for(let i=0;i<9;i++){const p=document.createElementNS(ns,'path');p.setAttribute('d',`M${14+i*32} 56 l16 0 l-12 30 l-16 0z`);p.setAttribute('fill','#3A190B');g.appendChild(p)}})})();
+
+/* ---------- split de títulos ---------- */
+$$('[data-split]').forEach(el=>{let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/( )/).forEach(w=>{if(w===' '||w===''){if(w)f.appendChild(document.createTextNode(' '));return}const wd=document.createElement('span');wd.style.cssText='display:inline-block;white-space:nowrap';[...w].forEach(ch=>{const s=document.createElement('span');s.className='ch';s.style.setProperty('--i',i++);s.textContent=ch;wd.appendChild(s)});f.appendChild(wd)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=='BR')walk(c)})};el.setAttribute('aria-label',el.textContent);walk(el);el.classList.add('sp')});
+
+/* ---------- entradas ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.18});
+$$('.rv,.sp').forEach(el=>io.observe(el));
+const sigIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in')}}),{threshold:.4});sigIO.observe($('#sig'));
+
+const setCW=()=>root.style.setProperty('--cw',Math.min(innerWidth,520)+'px');setCW();addEventListener('resize',setCW);
+/* ---------- abertura ---------- */
+const op=$('#open');let opened=false;
+root.style.overflow='hidden';
+function openIt(){if(opened)return;opened=true;op.classList.add('hit');setTimeout(()=>{op.classList.add('off');$('#capa').classList.add('go')},ANIM?420:0);setTimeout(()=>{op.remove();root.style.overflow='';$('#idx').classList.add('on');upd()},ANIM?1700:50)}
+op.addEventListener('click',openIt);$('#ent').addEventListener('click',e=>{e.stopPropagation();openIt()});
+
+/* ---------- capa: lâminas + manifesto ---------- */
+const sls=$('#sls');const sl=[];
+for(let i=0;i<8;i++){const o=document.createElement('div');o.className='sl';o.style.setProperty('--i',i);const s=document.createElement('div');s.className='si';s.style.setProperty('--i',i);const im=new Image();im.src=P('12');im.alt=i?'':'Mageca Chaves, retrato';im.decoding='async';s.appendChild(im);o.appendChild(s);sls.appendChild(o);sl.push(s)}
+const words=$$('#manif .w');
+// quebra manifesto em palavras
+(()=>{const p=$('#manif');const out=[];$$('.w',p).forEach(w=>{const cls=w.className;const parts=w.textContent.split(/(?<= )/);parts.forEach(t=>{const s=document.createElement('span');s.className=cls;s.textContent=t;out.push(s)});});p.innerHTML='';out.forEach(s=>p.appendChild(s))})();
+const mw=$$('#manif .w'),shade=$('#capa .shade'),wm=$('#capa .wm'),hint=$('#capa .hint');
+const T={capa:$('#capa'),pass:$('#pass'),rio:$('#rio'),marcas:$('#marcas')};
+const prog=el=>{const r=el.getBoundingClientRect();const t=r.height-H();return t>0?clamp(-r.top/t):0};
+const vis=el=>{const r=el.getBoundingClientRect();return r.bottom>-50&&r.top<H()+50};
+function coverFx(){const p=prog(T.capa),q=clamp(p/.55);
+ sl.forEach((s,i)=>{const l=clamp(q*1.7-i*.1);s.style.transform=`rotateY(${l*92}deg)`});
+ shade.style.opacity=1-clamp(q*1.6);wm.style.opacity=1-clamp(q*1.9);wm.style.transform=`translateY(${-q*50}px)`;hint.style.opacity=.85*(1-clamp(q*4));
+ const wp=clamp((p-.3)/.5);mw.forEach((w,i)=>{const l=clamp(wp*(mw.length+3)-i);w.style.opacity=.16+.84*l})}
+
+/* ---------- passarela ---------- */
+const PL=[
+ {t:'Natal no Rio Poty',s:'Shopping Rio Poty · 2026',v:'03'},
+ {t:'Look do dia',s:'Shopping Rio Poty',p:'12'},
+ {t:'Exposição imersiva',s:'Van Gogh · Rio Poty · 2024',v:'06'},
+ {t:'Seu Roque is back',s:'Evento BLR · 2024',p:'18'},
+ {t:'Arraiá Fogo e Forró',s:'Shopping Rio Poty · 2024',v:'08'},
+ {t:'Festival GiraSol',s:'Apresentação · 2023',v:'15'},
+ {t:'Produção nos bastidores',s:'Por trás da câmera',p:'49'},
+ {t:'Black Friday',s:'Shopping Rio Poty · 2026',v:'04'}];
+const ps=$('#pstage');const pc=PL.map((it,i)=>{const c=document.createElement('div');c.className='cd';let m;if(it.v){m=vid(it.v);c.dataset.v=1}else{m=new Image();m.src=P(it.p);m.alt=it.t;m.decoding='async'}c.appendChild(m);const dm=document.createElement('div');dm.className='dm';c.appendChild(dm);const cp=document.createElement('div');cp.className='cp';cp.innerHTML=`<b>${it.t}</b>${it.s}`;c.appendChild(cp);ps.appendChild(c);return c});
+const pcnt=$('#pc');let pAct=-1;
+function passFx(){const p=prog(T.pass),n=pc.length,x=p*(n-1);const on=vis(T.pass);
+ pc.forEach((c,i)=>{const d=i-x;if(d<-1.3||d>3.7||!on){c.style.visibility='hidden';return}c.style.visibility='visible';
+  if(d>=0){c.style.transform=`translate3d(0,${-d*9}%,${-d*230}px)`;c.style.opacity=1;c.children[1].style.opacity=clamp(d/2.2)*.7}
+  else{const e=-d;c.style.transform=`translate3d(${e*34}%,${-e*6}%,0) rotate(${e*11}deg) scale(${1-e*.12})`;c.style.opacity=1-e/1.3;c.children[1].style.opacity=0}});
+ const a=on?clamp(Math.round(x),0,n-1):-1;if(a!==pAct){if(pAct>=0&&pc[pAct].dataset.v)act(pc[pAct].firstChild,false);if(a>=0&&pc[a].dataset.v)act(pc[a].firstChild,true);pAct=a;if(a>=0)pcnt.textContent=String(a+1).padStart(2,'0')}}
+
+/* ---------- Rio Poty: íris + papel rasgado ---------- */
+const RL=[
+ {y:'2024',t:'Exposição imersiva Van Gogh',n:'06'},
+ {y:'2024',t:'Arraiá Fogo e Forró',n:'08'},
+ {y:'2026',t:'Natal no shopping',n:'03'},
+ {y:'2026',t:'Fim de ano, look do dia',n:'02'},
+ {y:'2026',t:'Black Friday',n:'04',x:'e campanha extra com o Sá App'}];
+const iris=$('#iris'),rcps=$('#rcps'),rdts=$('#rdts'),rgr=$('#rgr');
+const J=RL.map((_,k)=>Array.from({length:12},(_,i)=>{const s=Math.sin((k+3)*91.7+i*37.1)*43758.5453;return (s-Math.floor(s))*2-1}));
+const rlay=RL.map((it,k)=>{const l=document.createElement('div');l.className='rl';l.style.zIndex=k;const v=vid(it.n);l.appendChild(v);iris.appendChild(l);const c=document.createElement('div');c.innerHTML=`<b>${it.y}</b><span>${it.t}</span>${it.x?`<small>${it.x}</small>`:''}`;rcps.appendChild(c);const d=document.createElement('i');rdts.appendChild(d);return {l,v,c,d}});
+let rAct=-1;
+const torn=(k,t)=>{if(t>=1)return 'none';if(t<=0)return 'polygon(0 101%,100% 101%,100% 101%,0 101%)';const a=4*t*(1-t)*5;const base=lerp(108,-4,t);const pts=[];for(let i=0;i<=11;i++){pts.push(`${(i/11*100).toFixed(1)}% ${(base+J[k][i]*a).toFixed(1)}%`)}return `polygon(${pts.join(',')},100% 101%,0 101%)`};
+function rioFx(){const p=prog(T.rio),on=vis(T.rio);
+ const o=$('#rio-o').getBoundingClientRect(),fr=T.rio.querySelector('.stk').getBoundingClientRect();
+ const cx=o.left+o.width/2-fr.left,cy=o.top+o.height/2-fr.top,w=fr.width,h=fr.height;
+ const R=Math.hypot(Math.max(cx,w-cx),Math.max(cy,h-cy))+8;
+ const g=clamp((p-.03)/.3);const e=g*g*(3-2*g);const r=p<=.005?0:lerp(3,R,e);
+ iris.style.clipPath=`circle(${r.toFixed(1)}px at ${cx.toFixed(1)}px ${cy.toFixed(1)}px)`;
+ rgr.style.opacity=clamp((g-.6)/.4);rdts.style.opacity=clamp((g-.8)/.2);
+ const u=clamp((p-.36)/.52)*4;
+ rlay.forEach((o2,k)=>{const t=k===0?1:clamp((u-(k-.5))/.5);o2.l.style.clipPath=torn(k,t);o2.l.style.visibility=(k===0||t>0)?'visible':'hidden';
+  const a=1-clamp(Math.abs(u-k)/.38);o2.c.style.opacity=g>.85?a:0;o2.c.style.transform=`translateY(${(1-a)*26}px)`;o2.d.className=Math.abs(u-k)<.5?'on':''});
+ let a=on&&g>.1?clamp(Math.round(u),0,4):-1;if(!on)a=-1;
+ if(a!==rAct){rlay.forEach((o2,k)=>{act(o2.v,k===a||(k===a+1&&a>=0))});rAct=a}}
+
+/* ---------- marcas: cenas inclinadas ---------- */
+const BL=[
+ {a:'Seu',b:'Roque',k:'Evento · 2024',d:'Look e presença no retorno do Seu Roque, com a produtora BLR.',p:'18',pos:'50% 18%'},
+ {a:'Festival',b:'GiraSol',k:'Apresentação · 2023',d:'Ela apresenta o festival e leva o público do Piauí até o palco.',v:'15'},
+ {a:'Moda e',b:'lifestyle',k:'Conteúdo · looks',d:'Looks e rotina com a cara da marca, sem parecer anúncio.',v:'24'},
+ {a:'Varejo e',b:'gastronomia',k:'Conteúdo · reels',d:'Reels de visita à loja, direto, com a voz dela.',v:'17'},
+ {a:'Saúde e',b:'bem-estar',k:'Conteúdo · reels',d:'Conteúdo explicado com calma, sem repetir promessa de produto.',v:'16'}];
+const mstk=$('#mstk');const mc=BL.map((it,i)=>{const s=document.createElement('div');s.className='sc';s.style.zIndex=i+1;let m;if(it.v){m=vid(it.v)}else{m=new Image();m.src=P(it.p);m.alt=it.a+' '+it.b;m.decoding='async'}s.appendChild(m);s.insertAdjacentHTML('beforeend',`<div class="gr"></div><div class="tx"><div class="k">${it.k}</div><h3><span class="a">${it.a}</span><br><span class="b">${it.b}</span></h3><p>${it.d}</p></div><div class="dm"></div>`);mstk.appendChild(s);return s});
+const mn=$('#mn');let mAct=-1;
+function marcasFx(){const p=prog(T.marcas),n=mc.length,u=p*(n-1+.0001),on=vis(T.marcas);
+ mc.forEach((s,i)=>{const dm=s.lastChild;let tf,dim=0;
+  if(u<i-1){tf='translateY(110%) rotate(9deg)'}
+  else if(u<i){const t=1-(u-(i-1));const e=t*t;tf=`translateY(${e*108}%) rotate(${e*9}deg)`}
+  else{const q=clamp(u-i);tf=`translate3d(0,${-q*7}%,${-q*120}px) rotate(${-q*3}deg) scale(${1-q*.07})`;dim=q*.7}
+  s.style.transform=tf;dm.style.opacity=dim;s.style.visibility=(u<i-1||u>i+1.4||!on)?'hidden':'visible'});
+ const a=on?clamp(Math.round(u),0,n-1):-1;
+ if(a!==mAct){mc.forEach((s,i)=>{const v=s.querySelector('video');if(v)act(v,i===a)});mAct=a;if(a>=0)mn.textContent=String(a+1).padStart(2,'0')}}
+
+/* ---------- marquee de marcas ---------- */
+(()=>{const names=['Shopping Rio Poty','Festival GiraSol','Seu Roque','Art Farma','O Javali','Repris','Lenk','BotoEsthetic Teresina','Drogarias Globo','Sá App'];const h=names.map(n=>`<span>${n}<b>MC</b></span>`).join('');$('#mqi').innerHTML=h+h})();
+
+/* ---------- arquivo ---------- */
+const AR=[
+ {v:'03',g:'rio f',l:'Natal'},{p:'12',g:'rio f lk',l:'Look'},{v:'06',g:'rio f',l:'Van Gogh'},{p:'09',g:'rio f lk',l:'Look'},{v:'15',g:'ev f',l:'GiraSol'},
+ {p:'18',g:'ev f lk',l:'Seu Roque'},{v:'08',g:'rio ev f',l:'Arraiá'},{p:'49',g:'b',l:'Bastidor'},{v:'14',g:'ev f',l:'Piauí'},{p:'19',g:'ev lk f',l:'Look'},
+ {v:'04',g:'rio f',l:'Black Friday'},{p:'50',g:'b',l:'Produção'},{v:'05',g:'ev f',l:'Evento'},{p:'10',g:'rio lk f',l:'Look'},{v:'02',g:'rio f',l:'Fim de ano'},
+ {p:'20',g:'ev lk f',l:'Detalhe'},{v:'07',g:'rio f',l:'Shopping'},{p:'11',g:'rio lk f',l:'Look'},{v:'24',g:'lk f',l:'Look'},{p:'21',g:'ev f lk',l:'Look'},
+ {v:'40',g:'lk f',l:'Fitness'},{p:'22',g:'ev lk f',l:'Detalhe'},{v:'16',g:'f',l:'Saúde'},{p:'23',g:'ev lk f',l:'Look'},{v:'17',g:'f',l:'Varejo'}];
+const rows=$$('#rows .row');const tiles=AR.map((it,i)=>{const t=document.createElement('div');t.className='tl';t.dataset.g=it.g;let m;if(it.v){m=vid(it.v);t.dataset.v=it.v;t.insertAdjacentHTML('beforeend','<span class="pl"></span>');t.prepend(m);m.removeAttribute('data-src');m.poster=VP(it.v);m.remove();const im=new Image();im.src=VP(it.v);im.alt=it.l;im.decoding='async';t.prepend(im)}else{m=new Image();m.src=P(it.p);m.alt=it.l;m.decoding='async';t.dataset.p=it.p;t.prepend(m)}t.insertAdjacentHTML('beforeend',`<i>${it.l}</i>`);rows[i%2].appendChild(t);return t});
+const wall=$('#wall');let wallOn=false;
+const wio=new IntersectionObserver(es=>{wallOn=es[0].isIntersecting;if(wallOn)tiltWall()},{threshold:0});wio.observe(wall);
+function tiltWall(){if(!wallOn)return;const c=innerWidth/2;const half=Math.min(innerWidth,520)/2;const cx=(innerWidth-Math.min(innerWidth,520))/2+half;tiles.forEach(t=>{if(t.classList.contains('hid'))return;const r=t.getBoundingClientRect();const m=(r.left+r.width/2-cx)/half;const a=clamp(m,-1.4,1.4);t.style.transform=`rotateY(${(-a*30).toFixed(1)}deg) scale(${(1-Math.abs(a)*.1).toFixed(3)}) translateZ(${(-Math.abs(a)*50).toFixed(0)}px)`})}
+wall.addEventListener('scroll',tiltWall,{passive:true});
+// arrastar com mouse
+(()=>{let d=false,x=0,s=0;wall.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'){d=true;x=e.clientX;s=wall.scrollLeft}});addEventListener('pointerup',()=>d=false);addEventListener('pointermove',e=>{if(d)wall.scrollLeft=s-(e.clientX-x)})})();
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#chips button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;tiles.forEach(t=>{const ok=f==='all'||t.dataset.g.split(' ').includes(f);t.classList.toggle('hid',!ok)});wall.scrollTo({left:0,behavior:'smooth'});let n=0;const iv=setInterval(()=>{tiltWall();if(++n>14)clearInterval(iv)},60)});
+// lightbox
+const lb=$('#lb'),lbi=$('#lbi');
+function closeLb(){lb.classList.remove('on');const v=lbi.querySelector('video');if(v){v.pause();v.removeAttribute('src');v.load()}lbi.innerHTML='';root.style.overflow=''}
+wall.addEventListener('click',e=>{const t=e.target.closest('.tl');if(!t||t.classList.contains('hid'))return;lbi.innerHTML='';if(t.dataset.v){const v=document.createElement('video');v.src=V(t.dataset.v);v.poster=VP(t.dataset.v);v.controls=true;v.autoplay=true;v.loop=true;v.muted=true;v.playsInline=true;v.setAttribute('playsinline','');lbi.appendChild(v);const p=v.play();if(p&&p.catch)p.catch(()=>{})}else{const im=new Image();im.src=P(t.dataset.p);lbi.appendChild(im)}lb.classList.add('on');root.style.overflow='hidden'});
+$('#lbx').addEventListener('click',closeLb);lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+
+/* ---------- bastidor: arara ---------- */
+const BK=[
+ {t:'Produção de moda',p:'50',d:'Do conceito ao set: peças, equipe e horários organizados.'},
+ {t:'Lifestyle',p:'10',d:'Conteúdo de rotina que mostra a marca vivendo no dia a dia.'},
+ {t:'Styling',p:'20',d:'Monta o look: escolhe, combina e ajusta as peças com a cara da marca.'},
+ {t:'Assessoria',p:'49',d:'Assessoria de imagem da Gabi Pinho: rotina, agenda e presença.'},
+ {t:'Apresentação',p:'18',d:'Mestre de cerimônia e apresentadora em eventos e festivais.'}];
+const rack=$('#rack');const bc=BK.map((it,i)=>{const c=document.createElement('div');c.className='cb';c.innerHTML=`<span class="hk"></span><div class="in"><div class="fc"><img src="${P(it.p)}" alt="${it.t}" decoding="async"><i>${it.t}</i></div><div class="bk"><b><em>${it.t.split(' ')[0]}</em>${it.t.split(' ').slice(1).map(s=>' '+s).join('')}</b><p>${it.d}</p></div></div>`;c.addEventListener('click',()=>{if(i===bi){c.classList.toggle('flip')}else{go(i)}});rack.appendChild(c);return c});
+let bi=2;function go(i){bi=(i+bc.length)%bc.length;bc.forEach((c,k)=>{c.classList.remove('flip');const d=k-bi;const ang=d*13,tx=d*54;c.style.zIndex=10-Math.abs(d);c.style.transform=k===bi?'translateX(0) rotate(0) translateY(26px) scale(1.04)':`translateX(${tx}px) rotate(${ang}deg) scale(${1-Math.abs(d)*.04})`;c.style.filter=k===bi?'none':'brightness(.78)'})}
+go(2);$('#bprev').addEventListener('click',()=>go(bi-1));$('#bnext').addEventListener('click',()=>go(bi+1));
+(()=>{let x0=null;rack.addEventListener('pointerdown',e=>{x0=e.clientX});rack.addEventListener('pointerup',e=>{if(x0==null)return;const dx=e.clientX-x0;x0=null;if(Math.abs(dx)>50)go(bi+(dx<0?1:-1))})})();
+
+/* ---------- palco ---------- */
+const PV=[{v:'15',l:'Festival GiraSol · 2023'},{v:'14',l:'Piauí de ponta a ponta'},{v:'05',l:'Eventos ao vivo'}];
+const rail=$('#rail');const pv=PV.map(it=>{const d=document.createElement('div');d.className='pv';const v=vid(it.v);d.appendChild(v);d.insertAdjacentHTML('beforeend',`<div class="lb">${it.l}</div>`);rail.appendChild(d);return d});
+function focusRail(){const r0=rail.getBoundingClientRect(),c=r0.left+r0.width/2;let best=null,bd=1e9;pv.forEach(d=>{const r=d.getBoundingClientRect(),dd=Math.abs(r.left+r.width/2-c)/r.width;const t=clamp(dd);d.style.transform=`scale(${1-t*.18})`;d.style.filter=`blur(${(t*3).toFixed(1)}px)`;d.style.opacity=1-t*.45;if(dd<bd){bd=dd;best=d}});return best}
+let rOn=false;new IntersectionObserver(es=>{rOn=es[0].isIntersecting;if(!rOn)pv.forEach(d=>act(d.firstChild,false));else playRail()},{threshold:.25}).observe(rail);
+function playRail(){if(!rOn)return;const b=focusRail();pv.forEach(d=>act(d.firstChild,d===b))}
+rail.addEventListener('scroll',()=>{focusRail();clearTimeout(rail._t);rail._t=setTimeout(playRail,120)},{passive:true});
+setTimeout(()=>{const m=pv[1];rail.scrollLeft=m.offsetLeft-(rail.clientWidth-m.offsetWidth)/2;focusRail()},300);
+(()=>{const tc=$('#tc');let s=0;setInterval(()=>{if(!rOn)return;s++;const f=n=>String(n).padStart(2,'0');tc.textContent=`${f(Math.floor(s/3600))}:${f(Math.floor(s/60)%60)}:${f(s%60)}`},1000)})();
+
+/* ---------- formatos ---------- */
+const FM=[
+ ['Contrato','anual','Entregas mensais combinadas com a marca, com ajustes ao longo do ano.'],
+ ['Campanha','extra','Escopo próprio, fora do contrato mensal, para um lançamento ou data.'],
+ ['Conteúdo +','fotos','Material mensal em vídeo e foto, também para mídia offline.'],
+ ['Conteúdo','avulso','Uma entrega para a sua marca, sem contrato.'],
+ ['Styling e','produção','Look, set e equipe para a sua campanha ou ensaio.'],
+ ['Apresentação','e palestras','Eventos, festivais e conversas, com voz e presença.']];
+const fan=$('#fan');const fcs=FM.map((f,i)=>{const c=document.createElement('div');c.className='fc';c.innerHTML=`<div class="n">MC</div><div><h3><span>${f[0]}</span><br>${f[1]}</h3><p>${f[2]}</p></div>`;fan.appendChild(c);return c});
+let fanOn=false;new IntersectionObserver(es=>{fanOn=es[0].isIntersecting;if(fanOn)fanFx()},{threshold:0}).observe(fan);
+function fanFx(){if(!fanOn)return;const half=Math.min(innerWidth,520)/2,cx=(innerWidth-Math.min(innerWidth,520))/2+half;fcs.forEach(c=>{const r=c.getBoundingClientRect(),m=clamp((r.left+r.width/2-cx)/half,-1.4,1.4);c.style.transform=`rotate(${(m*7).toFixed(1)}deg) translateY(${(Math.abs(m)*14).toFixed(0)}px) scale(${(1-Math.abs(m)*.05).toFixed(3)})`})}
+fan.addEventListener('scroll',fanFx,{passive:true});
+
+/* ---------- briefing ---------- */
+const NEEDS=['Contrato anual com entregas mensais','Campanha com escopo próprio','Conteúdo mensal e fotos para mídia offline','Conteúdo avulso','Styling ou produção','Apresentação ou palestra'];
+const nd=$('#needs');NEEDS.forEach(n=>{const l=document.createElement('div');l.className='ln';l.innerHTML=`<span class="ck"></span><span>${n}</span>`;l.addEventListener('click',()=>l.classList.toggle('on'));nd.appendChild(l)});
+const paper=$('#paper'),tkt=$('#tkt');
+function showStep(s){$$('.stp',paper).forEach(x=>x.classList.toggle('on',+x.dataset.s===s));$$('.sn i',paper).forEach((x,i)=>x.classList.toggle('on',i<=s))}
+function bad(el){el.classList.remove('bad');void el.offsetWidth;el.classList.add('bad')}
+paper.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;const to=+b.dataset.go;
+ if(to===1&&!$('#f-marca').value.trim()){bad($('#f-marca'));return}
+ if(to===2&&!$$('.ln.on',nd).length){nd.animate([{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'none'}],{duration:350});return}
+ if(to===3){build();return}
+ showStep(to)});
+function build(){const marca=$('#f-marca').value.trim(),seg=$('#f-seg').value.trim()||'a combinar',need=$$('.ln.on span:last-child',nd).map(x=>x.textContent),q=$('#f-qd').value.trim()||'a combinar';
+ $('#tdl').innerHTML=`<dt>Marca</dt><dd></dd><dt>Segmento</dt><dd></dd><dt>Precisa</dt><dd></dd><dt>Quando</dt><dd></dd>`;const dd=$$('#tdl dd');dd[0].textContent=marca;dd[1].textContent=seg;dd[2].textContent=need.join(' · ');dd[3].textContent=q;
+ const msg=['Olá, Mageca! Tudo bem?','','Marca: '+marca,'Segmento: '+seg,'O que preciso: '+need.join(', '),'Período: '+q,'','Quero receber uma proposta.'].join('\n');
+ $('#twa').href='https://wa.me/5586998021245?text='+encodeURIComponent(msg);paper.style.display='none';tkt.hidden=false;tkt.style.animation='none';void tkt.offsetWidth;tkt.style.animation=''}
+$('#ted').addEventListener('click',()=>{tkt.hidden=true;paper.style.display='';showStep(0)});
+// faq
+$$('.fq button').forEach(b=>b.addEventListener('click',()=>b.parentElement.classList.toggle('on')));
+
+/* ---------- índice lateral + botão Proposta + luz do dia ---------- */
+const SC=[['capa','Capa'],['pass','Passarela'],['rio','Rio Poty'],['marcas','Marcas'],['arq','Arquivo'],['bast','Bastidor'],['palco','Palco'],['fmt','Parcerias'],['brief','Proposta']];
+const idx=$('#idx'),sun=$('#sun');const dots=SC.map(([id,l],i)=>{const a=document.createElement('a');a.href='#'+id;a.title=l;a.setAttribute('aria-label',l);a.style.top=(i/(SC.length-1)*100)+'%';a.style.marginTop='-5px';a.addEventListener('click',e=>{e.preventDefault();const el=document.getElementById(id);const y=el.getBoundingClientRect().top+scrollY+(el.classList.contains('trk')?3:0);scrollTo({top:y,behavior:ANIM?'smooth':'auto'})});idx.appendChild(a);return a});
+$('#prop').addEventListener('click',e=>{e.preventDefault();const y=$('#brief').getBoundingClientRect().top+scrollY;scrollTo({top:y,behavior:ANIM?'smooth':'auto'})});
+const STOPS=[[0,[254,236,210]],[.35,[235,196,154]],[.65,[122,68,35]],[1,[58,25,11]]];
+function dayCol(d){for(let i=1;i<STOPS.length;i++){if(d<=STOPS[i][0]){const a=STOPS[i-1],b=STOPS[i],t=(d-a[0])/(b[0]-a[0]);return a[1].map((v,k)=>Math.round(lerp(v,b[1][k],t)))}}return STOPS[3][1]}
+const propEl=$('#prop');let cur=-1;
+function chrome(){const d=clamp(scrollY/Math.max(1,document.documentElement.scrollHeight-H()));const c=dayCol(d);root.style.setProperty('--bg',`rgb(${c})`);root.style.setProperty('--fg',d>.5?'#FEECD2':'#3A190B');document.body.style.backgroundColor=`rgb(${c})`;root.style.backgroundColor=`rgb(${c})`;
+ sun.style.top=(d*100)+'%';
+ let a=0;SC.forEach(([id],i)=>{const r=document.getElementById(id).getBoundingClientRect();if(r.top<H()*.55)a=i});if(a!==cur){dots.forEach((x,i)=>x.classList.toggle('on',i===a));cur=a}
+ const b=$('#brief').getBoundingClientRect();propEl.classList.toggle('on',scrollY>H()*.5&&b.top>H()*.6)}
+function upd(){coverFx();passFx();rioFx();marcasFx();chrome();tiltWall();fanFx()}
+let raf=0;const sched=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;upd()})};
+addEventListener('scroll',sched,{passive:true});addEventListener('resize',sched);
+// vídeos soltos do arquivo e demais usam apenas lightbox; sticky controlados acima
+upd();
+addEventListener('load',upd);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(upd);
+})();
+</script>
+</body>
+</html>
